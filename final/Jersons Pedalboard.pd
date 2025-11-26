@@ -1,0 +1,8 @@
+#N canvas 74 230 1435 869 12;
+#X obj 148 272 Compressor;
+#X obj 149 20 JersonStereoDelay;
+#X obj 15 50 SimpleQ;
+#X obj 311 272 Chorus;
+#X connect 0 0 1 0;
+#X connect 1 1 3 0;
+#X connect 2 0 0 0;
